@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'Avali Scratch';
+    src: url('/avali-scratch.ttf') format('truetype');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('/roboto-variablefont.ttf') format('truetype');
+    font-display: swap;
+}

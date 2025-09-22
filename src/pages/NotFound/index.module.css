@@ -1,0 +1,15 @@
+.notfound {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.error {
+    font-size: 64px;
+    color: var(--error);
+    font-weight: bold;
+}
+
+.description {
+    font-size: 32px;
+}

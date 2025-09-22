@@ -1,0 +1,9 @@
+:root {
+    --background: #CDDCF1;
+    --primary: #36BBDC;
+    --secondary: #358EC6;
+    --border: #0D496E;
+    --link: var(--primary);
+    --footer: #000;
+    --error: #CB607A
+}

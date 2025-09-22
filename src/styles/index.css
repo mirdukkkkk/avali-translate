@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#app {
+    font-family: "Roboto", serif;
+    user-select: none;
+
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,45 @@
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 8px 8px;
+    font-size: 18px;
+    font-weight: bold;
+    background: var(--footer);
+    color: #FFF;
+
+    & a {
+        color: var(--link);
+        text-decoration: none;
+        cursor: pointer;
+        transition: filter 0.3s ease;
+    }
+
+    & a:visited,
+    & a:active,
+    & a:focus {
+        color: var(--link)
+    }
+
+    & a:hover {
+        filter: brightness(200%);
+    }
+
+    @media (max-width: 768px) {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+.license {
+    text-align: left;
+
+    @media (max-width: 768px) {
+        text-align: center;
+    }
+}
+
+.repo {
+    font-size: 18px;
+}
